@@ -224,6 +224,11 @@ A directory of AI software for professionals and creators. Every submission goes
 A directory of AI tools and SaaS products with dofollow links: free listings wait in a queue and need its badge, paid listings skip both.
 **Best for:** AI and SaaS products whose main goal is a backlink.
 
+### [ToolWorthy](https://www.toolworthy.ai/)
+AI software directory with comparisons and industry guides. Maker listings cost $49 for Fast Listing or $99 for Verified Listing and require editorial review; browsing is free. [Submission and pricing](https://www.toolworthy.ai/submit).
+**Best for:** AI software makers seeking discovery by task and industry.
+
+
 ---
 
 ## 📚 Software directories and review sites
