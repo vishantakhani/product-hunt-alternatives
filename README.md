@@ -224,6 +224,10 @@ A directory of AI software for professionals and creators. Every submission goes
 A directory of AI tools and SaaS products with dofollow links: free listings wait in a queue and need its badge, paid listings skip both.
 **Best for:** AI and SaaS products whose main goal is a backlink.
 
+### [BotsTest](https://botstest.com/)
+A robotics and embodied AI directory for hardware, software, models, datasets, and research resources. The [public submission form](https://botstest.com/submit/) offers a free Community listing subject to editorial review, with optional paid listing and sponsorship.
+**Best for:** makers of robotics software, platforms, and other resources for embodied AI developers.
+
 ---
 
 ## 📚 Software directories and review sites
