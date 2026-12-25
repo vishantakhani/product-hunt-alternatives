@@ -194,6 +194,10 @@ Features twelve new tools every day, picked from submissions and tagged by categ
 A large, human-reviewed directory of SaaS products and tools. The free listing keeps a dofollow link while its badge stays on your site; a one-time Premium plan needs no badge.
 **Best for:** any SaaS product or tool that wants a permanent listing.
 
+### [CodeTrendy](https://codetrendy.com/)
+A directory where builders list new startups, dev tools and online products, each on its own permanent page. The free listing needs a badge on your homepage, waits at least 30 days and is marked Unverified; a one-time paid plan needs no badge and goes live immediately.
+**Best for:** makers who want a permanent listing page rather than a launch day.
+
 ### [SideProjectors](https://www.sideprojectors.com)
 Showcase side projects, and even sell the ones you no longer want to run.
 **Best for:** side projects looking for users or a buyer.
