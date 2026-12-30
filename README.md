@@ -234,6 +234,10 @@ Slower to build up, but they put you in front of buyers actively comparing softw
 List your product as an alternative to well-known tools, where people are already looking for something different.
 **Best for:** products that replace a popular tool.
 
+### [Altworthy](https://altworthy.com/submit)
+Submit an independent alternative to a Big Tech app for free. Altworthy checks ownership and domain control before publishing, and labels optional paid placements.
+**Best for:** makers whose product can replace a familiar service like Gmail or Google Drive.
+
 ### [SaaSHub](https://www.saashub.com)
 Software discovery and alternatives, useful for long-term visibility.
 **Best for:** SaaS products in established categories.
